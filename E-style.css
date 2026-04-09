@@ -1,0 +1,372 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+body {
+  background-color: #FFD768;
+  color: rgb(15, 14, 14);
+}
+
+/* Make images responsive */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu {
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.courses-btn {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.logo img {
+  width: 40px;
+}
+
+/* Search */
+.search {
+  display: flex;
+  align-items: center;
+  background: #d9d9d9;
+  padding: 5px 10px;
+  border-radius: 3px;
+}
+
+.search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 8px;
+}
+
+.search-icon {
+  color: #333;
+  font-size: 18px;
+}
+
+/* Hero Section */
+.hero {
+  padding: 80px 60px;
+}
+
+.hero h1 {
+  font-size: 65px;
+  font-weight: 370;
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.courses {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f2f2f2;
+}
+
+.courses h1 {
+  font-size: 40px;
+  margin-bottom: 50px;
+  letter-spacing: 2px;
+}
+
+.course-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  flex: 1 1 300px; /* improved responsiveness */
+  max-width: 300px;
+  padding: 40px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.icon {
+  font-size: 60px;
+  color: #f4a300;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.card a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.card a span {
+  margin-left: 5px;
+}
+
+.card a:hover {
+  color: #f4a300;
+}
+
+/* Feedback */
+.feedback {
+  padding: 40px;
+  background: #FFD768;
+  text-align: center;
+}
+
+.feedback h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.testimonial {
+  background: white;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.testimonial h3 {
+  margin-bottom: 5px;
+}
+
+.testimonial p {
+  margin: 5px 0;
+}
+
+/* Login */
+.login-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.input-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  border-color: #4facfe;
+  outline: none;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  background: #4facfe;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background: #00c6ff;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: #fff;
+  font-size: 14px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  border-bottom: 1px solid #222;
+}
+
+.links a {
+  color: #ccc;
+  margin-right: 20px;
+  text-decoration: none;
+}
+
+.links a:hover {
+  color: #fff;
+}
+
+.social a {
+  margin-left: 10px;
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #555;
+}
+
+.social a:hover {
+  background: #ff9900;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+}
+
+.address {
+  color: #ff9900;
+  text-align: right;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .card {
+    max-width: 45%;
+  }
+
+  .footer-top,
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .address {
+    text-align: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .header {
+    padding: 15px;
+  }
+
+  .left {
+    flex-direction: column;
+  }
+
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .courses h1 {
+    font-size: 28px;
+  }
+
+  .card {
+    max-width: 100%;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  .search input {
+    width: 100%;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .courses h1 {
+    font-size: 22px;
+  }
+
+  .courses-btn {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
